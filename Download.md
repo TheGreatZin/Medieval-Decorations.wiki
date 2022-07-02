@@ -10,6 +10,6 @@
 </div>
 
 <p align="center">
-All versions can be found on <a href="url"><b>CurseForge</b></a>!
+All the versions can be found on <a href="url"><b>CurseForge</b></a>!
 </p>
 
