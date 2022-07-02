@@ -5,7 +5,7 @@
 <details>
   <summary>&nbsp;<h3>Barrels</h3></summary>
 
-- [**Flower**](https://github.com/TheGreatZin/MedievalDecorations/wiki/_FlowerBarrels)
+- [**Flower**](https://github.com/TheGreatZin/Medieval-Decorations/wiki/_FlowerBarrels)
    - _Barrel of Alliums_
    - _Barrel of Azure Bluets_
    - _Barrel of Blue Orchids_
